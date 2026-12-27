@@ -63,7 +63,11 @@
 My personal website showcasing my projects, technical skills,
 professional background, and journey into software development.
 
-<a href="https://giovannyorsini.dev">giovannyorsini.dev</a>
+<a href="https://giovannyorsini.dev">Live website</a>
+·
+<a href="https://github.com/giovannyorsini/portfolio">
+  View source code
+</a>
 
 <br/><br/>
 
@@ -72,7 +76,7 @@ professional background, and journey into software development.
 A full-stack application designed around construction
 service management and bookings.
 
-<a href="https://github.com/giovannyorsini/service-booking-system">View Repository</a>
+<a href="https://github.com/giovannyorsini/service-booking-system">View Repository</a>  
 
 </div>
 
